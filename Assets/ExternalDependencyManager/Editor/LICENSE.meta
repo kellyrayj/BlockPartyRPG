@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: ae8b2bc8d1ac4ad48f0ab2b2e7ac75fb
+labels:
+- gvh
+- gvh_version-1.2.186
+- gvhp_exportpath-ExternalDependencyManager/Editor/LICENSE
+timeCreated: 1584567712
+licenseType: Store
+TextScriptImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 297325
+  packageName: 'Block Blast Puzzle: Game Toolkit | 250 levels'
+  packageVersion: 2.1.2
+  assetPath: Assets/ExternalDependencyManager/Editor/LICENSE
+  uploadId: 778484
